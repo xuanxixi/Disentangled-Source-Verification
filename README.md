@@ -1,8 +1,9 @@
-# Disentangled Source Verification
+# Disentangled Deepfake Source Verification: Unified Formulation and Hyperbolic Embedding Framework
 
 Code, evaluation protocols, and pretrained-model links for
-"Toward Unified High-Level Speech Factor Disentanglement:
-Riemannian Framework for Deepfake Source Verification".
+"Disentangled Deepfake Source Verification: Unified Formulation and Hyperbolic Embedding Framework".
+
+## Pilot Cross-Task Probing Experiments
 
 ## Datasets
 
