@@ -11,7 +11,7 @@ Datasets used in this work.
 
 | Name            | Factor   | Description                                              | Link |
 |-----------------|----------|----------------------------------------------------------|------|
-| 1. SpoofCeleb   | Speaker  | 2.5M+ utterances, 1,251 speakers, 23 TTS systems         | [Website](https://www.jungjee.com/spoofceleb/) |
+| 1. SpoofCeleb   | Speaker  | 2.5M+ utterances, 1,251 speakers, 23 TTS systems         | [Website](https://huggingface.co/datasets/jungjee/spoofceleb) |
 | 2. MLAAD v8     | Language | 82 TTS models, 33 architectures, 38 languages            | [Website](https://deepfake-total.com/sourcetracing) |
 
 ## Proposed Evaluation Protocols
