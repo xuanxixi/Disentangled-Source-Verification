@@ -46,3 +46,18 @@ All nuisance factor encoders are publicly available pretrained models and are ke
 | 5. MMS-LID         | Language | 966M    | MMS (1,400+ languages)    | `mms-lid-256` (256 languages)      | [<img src="https://huggingface.co/front/assets/huggingface_logo.svg" alt="Hugging Face" width="20"/>](https://huggingface.co/facebook/mms-lid-256) |
 
 Encoder links accessed Sep. 21, 2026; protocol links accessed Oct. 5, 2026.
+
+# ✍️ Citation
+If you find our work helpful, please use the following citations.
+```  
+@misc{xuan2026disentangleddeepfakesourceverification,
+      title={Disentangled Deepfake Source Verification: Unified Formulation and Hyperbolic Embedding Framework}, 
+      author={Xi Xuan and Tomi H. Kinnunen},
+      year={2026},
+      eprint={2612.17114},
+      archivePrefix={arXiv},
+      primaryClass={eess.AS},
+      url={https://arxiv.org/abs/2612.17114}, 
+}
+```
+
