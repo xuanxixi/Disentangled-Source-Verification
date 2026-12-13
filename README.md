@@ -1,10 +1,18 @@
-# Disentangled Deepfake Source Verification: Unified Formulation and Hyperbolic Embedding Framework
+# Disentangled Deepfake Source Verification:<br>Unified Formulation and Hyperbolic Embedding Framework
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Submitted%20to-IEEE%20TASLP-blue" alt="Submitted to IEEE TASLP"/>
+  <a href="https://arxiv.org/abs/2612.17114"><img src="https://img.shields.io/badge/arXiv-2612.17114-b31b1b" alt="arXiv"/></a>
+  <a href="https://huggingface.co/datasets/xxuan-speech/SpoofCeleb_spk_protocal"><img src="https://img.shields.io/badge/HuggingFace-SpoofCeleb%20Protocols-FFD21E?logo=huggingface&logoColor=black" alt="SpoofCeleb protocols on Hugging Face"/></a>
+  <a href="https://huggingface.co/datasets/xxuan-speech/MLAAD_lang_protocal"><img src="https://img.shields.io/badge/HuggingFace-MLAAD%20Protocols-FFD21E?logo=huggingface&logoColor=black" alt="MLAAD protocols on Hugging Face"/></a>
+</p>
 
 ## 🎯 Task Overview
 
 <p align="center">
   <img src="Fig/fig1_task_overview.png" width="60%" alt="Fig. 1"/>
 </p>
+
 
 🖼️ **Fig. 1.** Illustration of the speech deepfake source verification system (top) and nuisance factor entanglement problem (bottom). (a) Entangled space clusters by nuisance factor, separating same-source utterances. (b) Disentangled space clusters by source generator, enabling correct verification.
 
