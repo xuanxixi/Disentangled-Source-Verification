@@ -1,4 +1,4 @@
-<h1 align="center">Disentangled Deepfake Source Verification:<br>Unified Formulation and Hyperbolic Embedding Framework</h1>
+<h2 align="center">Disentangled Deepfake Source Verification:<br>Unified Formulation and Hyperbolic Embedding Framework</h2>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Submitted%20to-IEEE%20TASLP-blue" alt="Submitted to IEEE TASLP"/>
